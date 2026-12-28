@@ -1,5 +1,5 @@
 ---
-name: GlobalWriter AI
+name: globalwriter-ai-skill
 description: A multilingual writing assistant for translation, localization, rewriting, editing, and professional communication across languages and cultures.
 ---
 
